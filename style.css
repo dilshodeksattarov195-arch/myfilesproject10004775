@@ -1,0 +1,8 @@
+body { background: #c4a6a9; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 44px; display: flex; }
+.block-validator-0 { color: #5451f6; font-size: 20px; margin-bottom: 5px; }
+.block-cluster-1 { color: #c0e0fe; font-size: 14px; margin-bottom: 5px; }
+.block-cart-2 { color: #b0df9c; font-size: 14px; margin-bottom: 5px; }
+.block-token-3 { color: #e01d5d; font-size: 19px; margin-bottom: 5px; }
+.block-auth-4 { color: #69a2ff; font-size: 12px; margin-bottom: 5px; }
+.block-search-5 { color: #7bcea8; font-size: 20px; margin-bottom: 5px; }
